@@ -14,7 +14,9 @@ You can modify or delete orders after they are created. To learn how to create a
    data_dark="/assets/images/dark/getting-started/shared/tap_on_order_dark.webp"
    alt="Tap on order" %}
 
-2) Tap on "Edit" button on the top right for modifying an order, or the "Delete Order" button at the bottom of the page for deletion.
+2) Tap on "Edit" button on the top right for modifying an order, or the "Delete Order" button at the bottom of the page for deletion. On Mac, "Delete" is in the toolbar.
+
+> Deleting an order also deletes its items, sales and attached files.
 
 > You can also delete orders from the "Orders" page by swiping left or long-pressing the order.
 

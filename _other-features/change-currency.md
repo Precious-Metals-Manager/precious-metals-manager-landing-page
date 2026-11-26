@@ -70,6 +70,7 @@ Once you’ve selected a currency, it will be applied across:
 
 * The app **does not convert historical data**. It only updates how values are *displayed*.
 * Prices you entered manually will remain unchanged — only the currency symbol and formatting are updated.
+* The currency is set per device. If you use the app on more than one device, change it on each one.
 
 ---
 

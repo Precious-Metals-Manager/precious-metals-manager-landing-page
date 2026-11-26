@@ -4,6 +4,8 @@ layout: article
 order: 2
 ---
 
+> The free plan includes up to {{ site.free_item_limit }} items. Upgrade to Pro for unlimited items.
+
 > An order is required before you can create an item. Follow the [Create an Order](https://preciousmetalsmanager.com/help/create-order/) steps and come back if you haven't created an order yet.
 
 The concept of "Item" in Precious Metals Manager represents a specific product, including name, physical details, year, quantity, unit price, tax, spot price, numismatic value, and note.
@@ -17,7 +19,7 @@ When you make a purchase at a coin shop or from another individual, you are buyi
    data_dark="/assets/images/dark/getting-started/shared/tap_on_order_dark.webp"
    alt="Tap on order" %}
 
-2) Tap on "+ Add item" button.
+2) Tap the "Add Item" button.
 
 {% include theme-image.html
    data_light="/assets/images/light/getting-started/create-item/add_item_button_light.webp"
@@ -40,10 +42,11 @@ When you make a purchase at a coin shop or from another individual, you are buyi
 * Wear (Optional): percentage of loss due to circulation. It's commonly used for junk silver. Only available when a preset is not selected.
 * Graded (Optional): toggle to indicate the item has been professionally graded. When enabled, allows selecting a Grading Company and Grade from your configured presets.
 * Unit Price (Optional)
-* Tax (Optional)
-* Spot Price: the market price at the time of the purchase. By default it uses the order date. Tap the toggle for manual input.
-* Numismatic Value (Optional): set a value per unit if this item is worth more than its melt value.
-* Exclude from Valuation (Optional): when enabled, the item won't count toward portfolio totals.
+* Tax Rate (Optional)
+* Spot Price: the market price at the time of the purchase. By default ("On date") it uses the order date. Tap the toggle to switch to "Manual" and enter it yourself.
+* Collector Value (Optional): tap "Add collector value" to show these fields:
+  * Numismatic Value (per unit): set it if this item is worth more than its melt value.
+  * Exclude from Valuation: when enabled, the item won't count toward portfolio totals.
 * Note (Optional)
 
 
@@ -75,7 +78,7 @@ or from the "Inventory" tab.
    data_dark="/assets/images/dark/getting-started/shared/inventory_with_item_dark.webp"
    alt="Add item button" %}
 
-The item screen shows all the details about the item. Additionally, you can attach up to two photos, mark the item as verified, add tags, export the item to PDF or add sales.
+The item screen shows all the details about the item. Additionally, you can attach up to two photos, mark the item as assayed, add tags, export the item to PDF or add sales.
 
 > Tags are a free-form way to group items across orders — "junk silver", "gift", "in safe", whatever suits you. Tap the tags row on the item screen to pick from existing tags or create a new one, and manage the full list under "Presets" → "Item Tags". You can then filter your inventory by tag.
 

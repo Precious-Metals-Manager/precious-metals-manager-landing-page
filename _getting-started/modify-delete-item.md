@@ -21,7 +21,7 @@ You can modify or delete items after they are created. To learn how to create an
    data_dark="/assets/images/dark/getting-started/shared/order_details_dark.webp"
    alt="Tap on order item" %}
 
-3) Now tap on the item you want to delete.
+3) Now tap on the item you want to modify or delete.
 
 {% include theme-image.html
    data_light="/assets/images/light/getting-started/shared/order_items_light.webp"
@@ -49,10 +49,10 @@ You can modify or delete items after they are created. To learn how to create an
 * Wear: percentage of loss due to circulation. It's commonly used for junk silver. Only editable when a preset is not selected.
 * Graded
 * Unit price
-* Tax
+* Tax Rate
 * Spot Price
-* Numismatic Value (Optional): value per unit if this item is worth more than its melt value.
-* Exclude from Valuation (Optional): when enabled, the item won't count toward portfolio totals.
+* Collector Value (Optional): Numismatic Value (per unit) and Exclude from Valuation.
+* Tags
 * Note
 
 > Some of the fields cannot be modified and selecting a different product preset is required.

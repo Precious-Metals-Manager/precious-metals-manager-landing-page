@@ -9,6 +9,8 @@ Here’s how to use this feature and what it can help you do.
 
 > Alerts are a Pro feature. Tapping Alerts without a subscription opens the upgrade screen.
 
+> Alerts are available on iPhone and iPad.
+
 ---
 
 ## What Is It For?
@@ -25,7 +27,7 @@ Alerts are ideal if you want to:
 ## How to Set Up Alerts
 
 1. **Go to Tools → Alerts**
-   Tap on the **Tools** tab in the bottom navigation bar, then select **Alerts** to view or manage your notifications.
+   On iPhone, tap the **Tools** tab, then select **Alerts**. On iPad, select **Alerts** in the sidebar.
 
 2. **Tap the + Button**
    In the top right, tap the **+** icon to open the alert type menu.
@@ -128,7 +130,7 @@ If no alerts exist, you'll see a message encouraging you to create one.
    alt="Alert notification" %}
 
 * Alerts use push notifications to notify you when your conditions are met.
-* The app will request permission the first time you open the **Alerts** tab.
+* The app will request permission the first time you open **Alerts**.
 * Make sure notifications are allowed in your **device settings** for full functionality.
 
 ---
@@ -138,6 +140,7 @@ If no alerts exist, you'll see a message encouraging you to create one.
 * Alerts are informational only — **not investment advice**.
 * Live prices and ratios are updated regularly but may not be instant.
 * Alerts require a supported **currency** setting.
+* Alerts are set up per device and aren't synced to your other devices.
 
 ---
 

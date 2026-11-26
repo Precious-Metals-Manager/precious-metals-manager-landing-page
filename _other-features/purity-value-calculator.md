@@ -25,7 +25,7 @@ The Purity Value Calculator is perfect if you want to:
 ## How to Use the Calculator
 
 1. **Go to Tools → Purity Value Calculator**
-   Tap on the **Tools** tab, then scroll to the **Calculators** section and select **Purity**.
+   Tap on the **Tools** tab, then select **Purity Value** in the **Calculators** section. On iPad and Mac, select **Purity Value Calculator** under **Utilities** in the sidebar.
 
 2. **Choose a Metal**
    Use the segmented control to select **Gold**, **Silver**, or **Platinum**. This sets the available purity rows and spot price source.

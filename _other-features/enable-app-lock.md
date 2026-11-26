@@ -7,14 +7,14 @@ App Lock adds an extra layer of security by requiring Face ID, Touch ID, or a pa
 
 ## How to Enable App Lock
 
-1) Open the Tools tab and tap the Settings button.
+1) Open the Tools tab and tap the Settings button. On iPad and Mac, select Settings in the sidebar.
 
 {% include theme-image.html
 data_light="/assets/images/light/shared/tools_settings_light.webp"
 data_dark="/assets/images/dark/shared/tools_settings_dark.webp"
 alt="Tools settings button" %}
 
-2) Scroll down and tap on App Lock.
+2) Scroll down to the Security section and tap on App Lock.
 
 {% include theme-image.html
 data_light="/assets/images/light/other-features/enable-app-lock/settings_app_lock_light.webp"

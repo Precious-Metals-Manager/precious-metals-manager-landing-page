@@ -8,13 +8,12 @@ The "Summary" tab is the first tab in the app and gives you a live overview of y
 
 ## Live Valuation
 
-The top section shows the total current value of your portfolio, the balance (total value minus total cost), and the percentage gain or loss.
+The top section shows the total current value of your portfolio, the balance (total value minus total cost), and the percentage gain or loss. Below that, **Today** shows how much your portfolio's value has changed since yesterday (Pro).
 
 Tap the valuation mode button to switch between:
 
 * **Spot**: values based on the spot price of each metal.
-* **Offer**: values based on the current dealer offer price (Pro).
-* **Both**: shows both spot and offer valuations side by side (Pro).
+* **Offer**: values based on the current dealer offer price (Pro). Palladium and copper have no offer price, so they're always valued at spot and marked "Spot".
 
 Below the balance, a horizontal bar chart shows how your portfolio value is distributed across metals, with each metal's allocation percentage and currency value.
 
@@ -22,6 +21,10 @@ Below the balance, a horizontal bar chart shows how your portfolio value is dist
    data_light="/assets/images/light/getting-started/summary/summary_valuation_light.webp"
    data_dark="/assets/images/dark/getting-started/summary/summary_valuation_dark.webp"
    alt="Portfolio summary valuation" %}
+
+## Value Trend
+
+The Value Trend card shows a small chart per metal of how your holdings' value has moved recently. Tap a metal to open its full Value Over Time report.
 
 ## Acquisition Cost
 
@@ -63,6 +66,8 @@ The Sales section summarizes all recorded sales across your portfolio:
 * Revenue (subtotal + shipping)
 * Acquisition cost (subtotal + shipping + tax)
 
+Tap **See All** to see every sale in one list.
+
 ## Refreshing prices
 
-Pull down to refresh live prices from the market, or tap the refresh button in the toolbar.
+Pull down to refresh live prices from the market. On Mac, click the refresh button in the toolbar.

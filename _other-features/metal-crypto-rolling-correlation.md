@@ -11,7 +11,11 @@ The **Rolling Correlation** chart lets you measure how closely a precious metal 
 ### How to Access This Screen
 
 1. Open the app and tap the **Tools** tab at the bottom.
-2. Scroll down and tap **Rolling Correlation**.
+2. Under **Metal vs. Market**, tap **Rolling Correlation**.
+
+On iPad and Mac, select it under **Trends - Metal vs. Crypto** in the sidebar.
+
+> Rolling Correlation is a Pro feature. Without a subscription the chart is blurred, and you'll see a button to upgrade.
 
 {% include theme-two-images.html
    data_light_1="/assets/images/light/other-features/metal-crypto-rolling-correlation/tools_rolling_correlation_light.webp"
@@ -27,15 +31,14 @@ The **Rolling Correlation** chart lets you measure how closely a precious metal 
 At the top of the screen, you'll find:
 
 * **Chart title:** Shows the selected window size (e.g., “3-month Rolling Correlation”).
-* **Segmented pickers:** Customize both the **time range** (e.g., 1M, 3M, 6M, 1Y) and **rolling window width** (1M, 2M, or 3M).
-
-> **Note:** Some options are available to Pro users only. If you try to use them without a subscription, you’ll see a prompt to upgrade.
+* **Time Period:** 3M, 6M, 1Y or 2Y.
+* **Correlation width:** the rolling window used for each point: 15-day, 30-day or 3-month. Windows longer than the selected time period aren't offered.
 
 ---
 
 ### Understanding the Chart
 
-Use the toolbar to select the **metal** (Gold, Silver, or Platinum) and the **comparison asset** (S&P 500, Bitcoin, or Ethereum).
+Use the toolbar to select the **metal** (any metal you have enabled under Settings → Metals) and the **comparison asset** (S&P 500, Bitcoin, or Ethereum).
 
 The line chart shows how the correlation between the selected metal and asset has changed over time:
 

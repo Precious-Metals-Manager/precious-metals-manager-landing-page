@@ -26,7 +26,7 @@ This view lets you:
 
 ## What You’ll See in the Offer Prices View
 
-When you open the **Offer Prices** screen, you’ll see:
+Tap **Tools**, then under **Pricing**, select **Offer Prices**. On iPad and Mac, select **Offer Prices** under **Market Insights** in the sidebar. You’ll see:
 
 ### Live Price Rows (Per Metal)
 
@@ -39,13 +39,16 @@ When you open the **Offer Prices** screen, you’ll see:
 
 Each row shows:
 
-| Element         | Description                                     |
-| --------------- | ----------------------------------------------- |
-| **Metal**       | The type of precious metal (Gold, Silver, etc.) |
-| **Spot Price**  | The current market value (per ounce)            |
-| **Offer Price** | The typical dealer retail price (per ounce)     |
+| Element         | Description                                              |
+| --------------- | -------------------------------------------------------- |
+| **Metal**       | The type of precious metal (Gold, Silver, Platinum)      |
+| **Offer Price** | The typical dealer retail price, per your weight unit    |
+| **Spot**        | The current market price, for comparison                 |
+| **Over Spot**   | How much the offer is above spot, as an amount and a %   |
 
-These values help you calculate the **real-world premium**.
+The **Over Spot** figure is the **real-world premium** you'd pay.
+
+> Offer prices aren't available for palladium and copper.
 
 ---
 

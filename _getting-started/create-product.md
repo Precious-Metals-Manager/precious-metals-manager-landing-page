@@ -8,7 +8,7 @@ redirect_from:
 
 The concept of "Product" in Precious Metals Manager represents either a coin, bar, round or piece of jewelry.
 
-1) Tap on the "Presets" tab.
+1) Tap on the "Presets" tab. Presets also hold your Sellers, Seller Tags, Item Tags and Grading Companies.
 
 {% include theme-image.html
    data_light="/assets/images/light/getting-started/create-bullion/presets_light.webp"
@@ -33,6 +33,7 @@ Alternatively, you can create a product preset while [creating an item](https://
 
 3) The input screen for registering a new product consists of:
 
+* Metal and Form Factor (only when creating the product from the Presets tab)
 * Name (Optional)
 * Mint (Optional)
 * Purity (aka fineness): represents the karat as a ratio. For Gold or Silver jewelry, shown as a picker (e.g. 24K, Sterling).

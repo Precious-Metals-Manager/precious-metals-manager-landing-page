@@ -27,9 +27,10 @@ Unlike dealer prices (which include premiums), spot prices show the **raw market
 
 You can access the **Live Spot Prices** screen from anywhere in the app with just a few taps:
 
-1. Open the app to the **main navigation**.
-2. Tap on the **Tools** tab (bottom of the screen).
-3. Select **Live Spot Prices** from the list.
+1. Tap the **Tools** tab at the bottom of the screen.
+2. Under **Pricing**, select **Spot Prices**.
+
+On iPad and Mac, select **Spot Prices** under **Market Insights** in the sidebar.
 
 You’ll be taken to a screen showing current market prices, updated automatically.
 
@@ -48,7 +49,7 @@ When you open the Live Spot Prices screen, you’ll see:
 
 ### One Row per Metal
 
-Each metal (Gold, Silver, Platinum, Palladium) shows:
+Each metal (Gold, Silver, Platinum, Palladium, Copper) shows:
 
 | Element           | Description                                   |
 | ----------------- | --------------------------------------------- |
@@ -69,38 +70,35 @@ Want to see how prices have moved over time?
 
 You’ll be able to:
 
-* Select a **time period**:
-  • 1 Week (1W)
-  • 1 Month (1M)
-  • 3 Months (3M)
+* Select a **time period**: 1W and 1M are free. 3M, 6M, 1Y and 2Y require Pro.
+* Choose your preferred **unit** from the toolbar: **troy ounces (oz t)** or **grams (g)**.
+* Tap and hold the chart to read the price on a specific date.
+* Check the **Highlights**: the low, high and average price for the period.
 
-* Choose your preferred **unit**:
-  • **Troy ounces (oz t)**
-  • **Grams (g)**
-
-This lets you analyze short-term trends and make smarter decisions about buying or selling.
+This lets you analyze trends and make smarter decisions about buying or selling.
 
 {% include theme-image.html
    data_light="/assets/images/light/other-features/live-spot-prices/historical_spot_price_light.webp"
    data_dark="/assets/images/dark/other-features/live-spot-prices/historical_spot_price_dark.webp"
    alt="Historical spot prices" %}
 
-## Add a Widget to Your iOS Home Screen
+## Add a Widget to Your Home Screen or Lock Screen
 
-Track spot prices without even opening the app!
+Track prices without even opening the app. Two widgets are available:
 
-### To add the **Precious Metals Manager Widget**:
+* **Precious Metals Manager Widget**: live spot prices and daily change for your metals. Long-press the widget and choose **Edit Widget** to pick the currency and weight unit.
+* **Gold/Silver Ratio**: the live gold to silver ratio.
 
-1. Long-press on your **iOS home screen**
-2. Tap the **"+" (Add)** button in the top-left corner
-3. Search for "**PM Manager**" or "**Precious Metals Manager Widget**"
-4. Select a widget size and tap **Add Widget**
+Both come in a small Home Screen size and in Lock Screen sizes on iPhone. On Mac, add them from the Notification Center or desktop widget gallery.
 
-The widget will:
+### To add a widget on iPhone or iPad:
 
-* Display live spot prices
-* Update automatically in the background
-* Match your selected currency
+1. Long-press an empty area of your **Home Screen** until the apps jiggle.
+2. Tap **Edit** (or **"+"**) in the top-left corner, then **Add Widget**.
+3. Search for **Precious Metals Manager**.
+4. Pick a widget and tap **Add Widget**.
+
+The widgets update automatically in the background. Tapping the spot price widget opens Spot Prices in the app.
 
 {% include theme-image.html
    data_light="/assets/images/dark/spot_prices_widget_dark.webp"

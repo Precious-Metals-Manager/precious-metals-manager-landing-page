@@ -1,116 +1,68 @@
 ---
-title: Backup to JSON
+title: Export to JSON
 layout: article
 under_construction: false
 ---
 
-Whether you're switching devices, creating backups, or sharing data with your accountant, **Precious Metals Manager** makes it easy to export your full portfolio in a structured format.
+Export your full portfolio to a JSON file to keep your own copy, use it in other tools, or import it back into the app later.
 
-In this guide, we’ll show you how to export your **entire dataset as a JSON file**, and how to optionally include **attachments** like receipts and certificates.
-
----
-
-## 🧾 What Is a JSON File?
-
-A **JSON (JavaScript Object Notation)** file is a structured way to store data. It’s especially useful for:
-
-* Creating full backups
-* Importing your data into another device
-* Sharing your data with a developer or accountant
-* Migrating data between apps or formats
+> Exporting data is a Pro feature. Tapping an export option without a subscription opens the upgrade screen. Your data and order files are already backed up automatically every day. See [Automatic backups and restore](https://preciousmetalsmanager.com/help/automatic-backups/).
 
 ---
 
-## 📋 What Does the Export Include?
+## What Gets Exported
 
-Exporting to JSON will include:
+* All your **orders**, along with their **items** and **sales**
+* All your **products** (coins, bars, rounds and jewelry)
+* Your **sellers**, including their tags
+* Your **tags**
+* Notes, prices and other details
 
-✅ All your **Orders**
-✅ All your **Products** (coins, bars, rounds, jewelry)
-✅ All associated **Items** in each order
-✅ Your **Sellers**, including tags
-✅ Your configured **Tags**
-✅ All **notes**, **prices**, and **metadata**
-
-If you choose to, you can **also export your file attachments**, such as:
-
-📎 Scanned invoices
-📎 Photos of your items
-📎 Certificates of authenticity
+Order files (invoices, receipts, certificates) are exported separately. See below.
 
 ---
 
-## 🧭 How to Export Your Data to JSON
+## How to Export
 
-1. **Go to Settings**
-   Tap the settings button on the "Tools" tab or on the sidebar if you are using the app from an iPad or Mac.
-
-2. **Scroll to the “Backup” section**
-   This is where you'll find all import/export options.
-
-3. **Tap “Export Data to JSON”**
-   Look for the option labeled **“Export dat to JSON”****.
-
-4. Select the location where the CSV file or attachments will be saved.
+1. **Open Settings.** Tap **Tools → Settings** on iPhone, or **Settings** in the sidebar on iPad and Mac.
+2. **Scroll to the "Export" section.**
+3. **Tap "Export data to JSON".**
+4. **Choose where to save the file.**
 
 {% include theme-two-images.html
    data_light_1="/assets/images/light/shared/tools_settings_light.webp"
    data_dark_1="/assets/images/dark/shared/tools_settings_dark.webp"
    data_light_2="/assets/images/light/backup-and-restore/backup-to-json/settings_export_to_json_light.webp"
    data_dark_2="/assets/images/dark/backup-and-restore/backup-to-json/settings_export_to_json_dark.webp"
-   alt="Sale details screens" %}
+   alt="Export to JSON from settings screen" %}
 
 ---
 
-## 📎 Need to Export Attachments Too?
+## Export Order Files
 
-If you also want to back up your images, scanned receipts, and other attachments:
+To also save the files attached to your orders:
 
-1. In the same **Backup** section of Settings
-2. Tap **“Export attachments”**
+1. In the same **Export** section, tap **Export attachments**.
+2. Choose where to save the archive (an `.aar` file).
 
-Attachments are exported separately to keep file sizes manageable. It’s a good idea to **export your data first**, then your attachments.
-
-📌 *Tip: If you're planning to restore your data later, be sure to **import attachments first**, so the app can link them correctly.*
+To bring them back later, tap **Import attachments** and select that file. Any existing order files with the same name are replaced.
 
 ---
 
-## 🔄 Importing Later?
+## Import a JSON File
 
-If you’ve exported your data and attachments, you can restore them anytime:
+1. Go to **Settings → Automatic Backups** and tap **Restore…**
+2. Tap **Choose File…** and select your `.json` file.
+3. Tap **Import**.
 
-1. Go back to the Backup section
-2. Tap **“Import attachments”** first
-3. Then tap **“Import Data from JSON”**
-
-{% include theme-two-images.html
-   data_light_1="/assets/images/light/shared/tools_settings_light.webp"
-   data_dark_1="/assets/images/dark/shared/tools_settings_dark.webp"
-   data_light_2="/assets/images/light/backup-and-restore/backup-to-json/settings_import_from_json_light.webp"
-   data_dark_2="/assets/images/dark/backup-and-restore/backup-to-json/settings_import_from_json_dark.webp"
-   alt="Export/Import to/from JSON from settings screen" %}
+If you're also restoring order files, import the attachments as well.
 
 ---
 
-## 🔒 Is My Data Secure?
+## Is My Data Secure?
 
-Yes — your data never leaves your device unless you explicitly export it. All files are stored **locally or in your private iCloud account**. You control when and how your data is shared.
-
----
-
-## 🧰 Use Cases for JSON Export
-
-* Transfer your collection to a new phone
-* Share data with professionals
-* Keep regular backups
-* Migrate to a new format in the future
+Yes. The file is created on your device and only goes where you choose to save or send it.
 
 ---
 
-## 🎉 That’s It!
-
-You now know how to export and secure your entire precious metals portfolio using the JSON format. Whether you're a casual collector or a serious investor, this feature ensures your records are safe, portable, and future-proof.
-
----
-
-Have questions or feedback? Reach out via the app’s Send feedback section!
+Have questions or feedback? Reach out via the app's Send feedback section!

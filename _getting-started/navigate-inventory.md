@@ -15,7 +15,7 @@ The "Inventory" tab gives you a consolidated view of everything you own, grouped
 
 ## Search and filter
 
-Use the search bar to find items by name or mint. Tap the filter icon to open the filters sheet, where you can narrow down results by:
+Use the search bar to find items by name or mint. Tap the calendar icon to show only products with purchases or sales between two dates. Tap the filter icon to open the filters sheet, where you can narrow down results by:
 
 * Date Range: show only products with purchases or sales within a selected date range.
 * Metal (Gold, Silver, Platinum, Palladium, Copper)
@@ -27,7 +27,7 @@ Use the search bar to find items by name or mint. Tap the filter icon to open th
 
 Tap "All Items (Reset)" at the top of the sheet to clear every filter at once.
 
-Tap the sort menu to order the list by Name or Stock, ascending or descending.
+Tap the "..." menu in the toolbar to sort the list by Name or Stock (ascending or descending), or to apply a quick Metal, Form Factor, Gift, In-Stock or Not Assayed filter.
 
 > The filter icon appears filled when one or more filters are active.
 
@@ -51,7 +51,7 @@ Each row in the Purchases tab shows the order date, seller, invoice number, item
 
 3) Tap on a purchase row to open the item details screen. From there you can:
 
-* Mark the item as verified using the Verified toggle.
+* Mark the item as assayed using the Assayed toggle.
 * Attach up to two photos.
 * Add tags to the item.
 * Review price breakdown, premium, product specifications, and grading information.

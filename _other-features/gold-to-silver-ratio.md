@@ -9,7 +9,9 @@ The **Gold to Silver Ratio** chart helps you compare the relative value of gold 
 ### How to Access This Screen
 
 1. Open the app and tap the **Tools** tab at the bottom.
-2. Scroll down and select **Gold to Silver Ratio**.
+2. Under **Pricing**, select **Gold to Silver Ratio**.
+
+On iPad and Mac, select **Gold/Silver Ratio** under **Market Insights** in the sidebar.
 
 {% include theme-two-images.html
    data_light_1="/assets/images/light/other-features/gold-to-silver-ratio/tools_gold_silver_ratio_light.webp"
@@ -33,12 +35,15 @@ At the top of the chart, you can switch between different timeframes:
 * **1Y**: Last year
 * **2Y**: Last 2 years
 
-These are available to **Pro users** only. If you're not subscribed, you’ll see a prompt to upgrade when trying to change the date range.
 
 ### Chart Features
 
 * **Interactive chart**: Tap and hold the chart to explore the ratio at specific dates. The value and date update live as you move your finger.
 * **Color-coded change indicator**: The app shows green or red highlights depending on whether the ratio has increased or decreased.
+
+### Widget
+
+Add the **Gold/Silver Ratio** widget to your Home Screen or Lock Screen to keep an eye on the ratio without opening the app. See [Add a Widget](https://preciousmetalsmanager.com/help/live-spot-prices/#add-a-widget-to-your-home-screen-or-lock-screen) for the steps.
 
 ### About the Ratio (Below the Chart)
 

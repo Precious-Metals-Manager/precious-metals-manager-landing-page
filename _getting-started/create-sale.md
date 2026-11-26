@@ -4,6 +4,8 @@ layout: article
 order: 4
 ---
 
+> Recording sales is a Pro feature. Without a subscription, tapping "Add Sale" opens the upgrade screen.
+
 > An item is required before you can record a sale. Follow the [Create an Item](https://preciousmetalsmanager.com/help/create-item/) steps and come back if you haven't created an item yet.
 
 The concept of "Sale" in Precious Metals Manager represents a transaction with a third-party organization or individual. In other words, a sale refers to a decrease in the stock of a particular item, whether for a profit, a loss, or as a gift.

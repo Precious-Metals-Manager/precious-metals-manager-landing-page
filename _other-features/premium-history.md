@@ -22,8 +22,8 @@ Use Premium History when you want to:
 
 ## How to Open It
 
-1. **Tap the "Catalog" tab**
-   Browse or search the catalog and tap the coin or bar you're interested in.
+1. **Open the Bullion Catalog**
+   On iPhone, tap **Tools → Bullion Catalog**. On iPad and Mac, select **Catalog** under **Market Insights** in the sidebar. Browse or search the catalog (you can filter by metal or show junk silver) and tap the coin or bar you're interested in.
 
 2. **Find the premium card**
    On the product's detail screen you'll see a summary card with the current premium and a verdict:
@@ -52,7 +52,7 @@ Right below the premium card, the **Dealers** card shows how many dealers are of
 
 * Dealers are listed cheapest first, with the lowest tagged **Best Price**.
 * The header shows the dealer count and the full price spread.
-* Each row is marked **Live** or **Stale**, with how long ago the price was seen.
+* Each row shows the dealer's country flag and is marked **Live** or **Stale**, with how long ago the price was seen.
 * Tap a dealer to open that product's page on their own site.
 * Pull down to refresh.
 

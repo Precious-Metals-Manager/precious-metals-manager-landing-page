@@ -9,7 +9,9 @@ Compare how a precious metal performs against a market asset (S&P 500, Bitcoin, 
 ### How to Access This Screen
 
 1. Open the app and tap the **Tools** tab at the bottom.
-2. Tap **Performance Over Time** in the list.
+2. Under **Metal vs. Market**, tap **Performance Over Time**.
+
+On iPad and Mac, select it under **Trends - Metal vs. Crypto** in the sidebar.
 
 {% include theme-two-images.html
    data_light_1="/assets/images/light/other-features/metal-crypto-performance-over-time/tools_performance_over_time_light.webp"
@@ -33,24 +35,24 @@ At the top, you can choose different time ranges:
 
 * **1W** – One week
 * **1M** – One month
-* **3M** – Three months
-* **6M** – Six months
-* **1Y** – One year
+* **3M** – Three months (Pro)
+* **6M** – Six months (Pro)
+* **1Y** – One year (Pro)
+* **2Y** – Two years (Pro)
 
-These are available to **Pro users only**. If you’re not a subscriber, you’ll be prompted to upgrade when trying to change the timeframe.
+1W and 1M are free. The longer ranges require Pro.
 
 ### Chart Details
 
-* The chart below shows the percentage change for each asset (metal and crypto) over time.
-* **Blue line**: The selected metal (e.g. Gold)
-* **Green line**: The selected comparison asset (e.g. S&P 500, BTC, or ETH)
+* The chart below shows the percentage change for each asset over time, with one line for the metal and one for the comparison asset.
 * Y-axis labels are formatted as percentages to help you quickly spot outperformance.
+* Tap and hold the chart to compare both assets on a specific date.
 
 ### Customize Your Comparison
 
 Use the toolbar to change:
 
-* **Metal**: Gold, Silver, or Platinum.
+* **Metal**: any of the metals you have enabled under Settings → Metals.
 * **Comparison asset**: S&P 500, Bitcoin (BTC), or Ethereum (ETH).
 
 ### About the Chart

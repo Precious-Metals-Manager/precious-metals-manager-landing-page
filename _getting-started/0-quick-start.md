@@ -13,4 +13,6 @@ layout: article
 
 5. [Navigate inventory](https://preciousmetalsmanager.com/help/navigate-inventory/)
 
-6. [Visualize portofio summary](https://preciousmetalsmanager.com/help/summary/)
+6. [Visualize portfolio summary](https://preciousmetalsmanager.com/help/summary/)
+
+7. [Sync between iPhone, iPad and Mac](https://preciousmetalsmanager.com/help/icloud-sync/)

@@ -31,6 +31,13 @@ Use Monthly Budget when you want to:
 
 4. **Tap "Save"**
 
+{% include theme-two-images.html
+   data_light_1="/assets/images/light/other-features/monthly-budget/tools_monthly_budget_light.webp"
+   data_dark_1="/assets/images/dark/other-features/monthly-budget/tools_monthly_budget_dark.webp"
+   data_light_2="/assets/images/light/other-features/monthly-budget/monthly_budget_light.webp"
+   data_dark_2="/assets/images/dark/other-features/monthly-budget/monthly_budget_dark.webp"
+   alt="Monthly Budget" %}
+
 ---
 
 ## Reading the Screen
@@ -55,6 +62,7 @@ Use Monthly Budget when you want to:
 
 * Budgets are per metal, not per order, so a single mixed order can draw down several rows at once.
 * Spending is counted by order date, so back-dating an order moves it out of this month's figures.
+* Budget limits are saved on each device and aren't synced, so set them on every device you use.
 * Pair this with the Dollar-Cost Averaging report under Tools → Reports to check that a steady budget is actually lowering your average cost.
 
 ---
